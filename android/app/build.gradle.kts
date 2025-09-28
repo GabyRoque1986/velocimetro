@@ -6,6 +6,19 @@ plugins {
 }
 
 android {
+    android {
+    compileSdk = 33
+    defaultConfig {
+        applicationId = "com.seuprojeto.velocimetro"
+        minSdk = 21
+        targetSdk = 33
+        versionCode = 1
+        versionName = "1.0"
+    }
+
+    ndkVersion = "27.0.12077973" // <- ADICIONE ESSA LINHA
+}
+
     namespace = "com.example.velocimetro"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
